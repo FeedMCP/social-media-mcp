@@ -1,0 +1,67 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.feedmcp/mcp",
+  "title": "FeedMCP — Social Media & Ad Library MCP (YouTube, X, IG, TikTok, LI, Reddit)",
+  "description": "4-tool OAuth MCP for YouTube, X, Instagram, TikTok, LinkedIn, Reddit & Ad Libraries (pay-per-call).",
+  "version": "0.1.2",
+  "websiteUrl": "https://feedmcp.com/mcp/?utm_source=mcp_registry",
+  "icons": [
+    {
+      "src": "https://feedmcp.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/FeedMCP/social-media-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@feedmcp/mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FEEDMCP_API_KEY",
+          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "registryType": "pypi",
+      "identifier": "feedmcp-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FEEDMCP_API_KEY",
+          "description": "FeedMCP API key (fmk_live_...). Optional for free find/describe; required for call and account. $0.10 free trial at https://feedmcp.com/console/keys/",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.feedmcp.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (e.g. Bearer fmk_live_...). Optional for OAuth 2.1 clients and free find/describe; required for call and account.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
