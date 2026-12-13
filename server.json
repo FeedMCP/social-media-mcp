@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.feedmcp/mcp",
-  "title": "FeedMCP — Social Media & Ad Library MCP (YouTube, X, IG, TikTok, LI, Reddit)",
-  "description": "4-tool OAuth MCP for YouTube, X, Instagram, TikTok, LinkedIn, Reddit & Ad Libraries (pay-per-call).",
+  "title": "FeedMCP — Social & Ad MCP (YouTube, X, IG, TikTok, LinkedIn, Reddit, RedNote, Douyin, WeChat)",
+  "description": "4-tool OAuth MCP: YouTube, X, Instagram, TikTok, LinkedIn, Reddit, Xiaohongshu, Douyin, Ad Libraries",
   "version": "0.1.2",
   "websiteUrl": "https://feedmcp.com/mcp/?utm_source=mcp_registry",
   "icons": [
